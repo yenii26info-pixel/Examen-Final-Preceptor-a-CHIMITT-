@@ -9,3 +9,4 @@ Informe de **1 a 2 páginas** con estas secciones:
 
 ## Entrega
 Subí a esta carpeta **únicamente** el archivo `informe.docx`.
+https://notebooklm.link.google/1LIt7Ut4EsM2
